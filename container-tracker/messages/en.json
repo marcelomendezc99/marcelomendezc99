@@ -1,0 +1,33 @@
+{
+  "common": {
+    "appName": "Container Tracker"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "containers": "Containers",
+    "clients": "Clients",
+    "settings": "Settings"
+  },
+  "pages": {
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Welcome to Container Tracker"
+    },
+    "containers": {
+      "title": "Containers",
+      "description": "Manage your containers"
+    },
+    "clients": {
+      "title": "Clients",
+      "description": "Manage your clients"
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Application settings"
+    }
+  },
+  "language": {
+    "english": "English",
+    "spanish": "Spanish"
+  }
+}

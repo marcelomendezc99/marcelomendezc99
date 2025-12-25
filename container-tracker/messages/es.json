@@ -1,0 +1,33 @@
+{
+  "common": {
+    "appName": "Rastreador de Contenedores"
+  },
+  "nav": {
+    "dashboard": "Panel",
+    "containers": "Contenedores",
+    "clients": "Clientes",
+    "settings": "Configuración"
+  },
+  "pages": {
+    "dashboard": {
+      "title": "Panel",
+      "welcome": "Bienvenido a Rastreador de Contenedores"
+    },
+    "containers": {
+      "title": "Contenedores",
+      "description": "Gestionar sus contenedores"
+    },
+    "clients": {
+      "title": "Clientes",
+      "description": "Gestionar sus clientes"
+    },
+    "settings": {
+      "title": "Configuración",
+      "description": "Configuración de la aplicación"
+    }
+  },
+  "language": {
+    "english": "Inglés",
+    "spanish": "Español"
+  }
+}
